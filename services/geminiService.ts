@@ -1,14 +1,5 @@
-
 import { GoogleGenAI, Type } from "@google/genai";
 import type { GenerationParams, SequenceData } from '../types';
-
-if (!process.env.API_KEY) {
-    // This is a placeholder check. In a real environment, the key would be set.
-    // In this specific runtime, process.env.API_KEY is assumed to be available.
-    console.warn("API_KEY environment variable not set. API calls will fail.");
-}
-
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY! });
 
 const responseSchema = {
     type: Type.OBJECT,
@@ -73,6 +64,13 @@ Please generate a 3-part Welcome Email Sequence for the following:
 `;
 
   try {
+    // Lazily initialize the Gemini client to avoid an app crash on load if the API key is missing.
+    // This is crucial for deployment environments like Netlify.
+    if (!process.env.API_KEY) {
+        throw new Error("API key not found. Please ensure the API_KEY environment variable is configured in your hosting provider's settings (e.g., Netlify).");
+    }
+    const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+
     const response = await ai.models.generateContent({
       model: "gemini-2.5-flash",
       contents: userPrompt,
@@ -84,6 +82,9 @@ Please generate a 3-part Welcome Email Sequence for the following:
     });
 
     const jsonText = response.text.trim();
+    if (!jsonText) {
+        throw new Error("Received an empty response from the API.");
+    }
     const data = JSON.parse(jsonText);
 
     // Basic validation to ensure the structure is correct
@@ -95,6 +96,7 @@ Please generate a 3-part Welcome Email Sequence for the following:
 
   } catch (error) {
     console.error("Error calling Gemini API:", error);
-    throw new Error("Failed to generate email sequence. Please check your inputs and try again.");
+    const errorMessage = error instanceof Error ? error.message : "An unknown error occurred.";
+    throw new Error(`Failed to generate email sequence. ${errorMessage}`);
   }
 }
