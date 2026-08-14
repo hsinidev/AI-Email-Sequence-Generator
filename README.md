@@ -1,19 +1,21 @@
 <div align="center">
-# 🚀 Ai Email Sequence Generator
-### *High-Performance Autonomous Intelligence & Modular TypeScript Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Ai%20Email%20Sequence%20Genera&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Ai Email Sequence Generator Header Banner" />
 
-<img src="https://storage.googleapis.com/aistudio-hosting/generative-ai-studio/gallery/images/email-sequence-generator-screenshot.png" alt="Application Screenshot" width="800"/>
+  <h1>🚀 Ai Email Sequence Generator</h1>
+  <p><em>High-Performance Autonomous Intelligence & Modular TypeScript Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev/AI-Email-Sequence-Generator"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Ai Email Sequence Generator** is an enterprise-grade artificial intelligence solution engineered for low-latency reasoning, deterministic workflow automation, and high-accuracy data orchestration. Built with modern **TypeScript** and **TypeScript**, it delivers modular architecture and seamless developer ergonomics.
@@ -26,84 +28,13 @@
 - **Developer-First APIs**: Type-safe interfaces with comprehensive observability.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# 🤖 AI Email Sequence Generator
-
-<p align="center">
-  <em>A powerful, single-purpose web application that leverages the Google Gemini API to instantly generate a complete 3-part email marketing sequence.</em>
-</p>
-
-<p align="center">
-</p>
-
----
-
-<!-- 
-Replace the image URL below with a screenshot of your application! 
--->
-<p align="center">
-  <img src="https://storage.googleapis.com/aistudio-hosting/generative-ai-studio/gallery/images/email-sequence-generator-screenshot.png" alt="Application Screenshot" width="800"/>
-</p>
-
-## 🎯 The Problem
-
-Writing compelling email marketing sequences is time-consuming and requires significant copywriting skill. Marketers, creators, and business owners often struggle to craft engaging content that converts, leading to missed opportunities and stalled growth.
-
-## ✨ The Solution
-
-The **AI Email Sequence Generator** solves this by acting as an expert copywriter on demand. By simply providing a few key details about your product and goals, you can generate a high-quality, 3-part email sequence in seconds. It's designed for speed, efficiency, and results.
-
----
-
-## 🚀 Key Features
-
--   **🤖 AI-Powered Copywriting**: Utilizes Google's powerful `gemini-2.5-flash` model to generate human-like, persuasive email copy that aligns with your brand.
--   **🔧 Fully Customizable Inputs**: Tailor the sequence by defining:
-    -   **Product/Newsletter Topic**: The core subject of the emails.
-    -   **Sequence Goal**: The primary objective (e.g., first purchase, webinar signup).
-    -   **Key Content Points**: A strategic outline for each of the three emails.
--   **📄 Structured 3-Part Sequence**: Automatically generates a standard and effective welcome sequence:
-    1.  **Welcome Email**: Greet new subscribers and deliver initial value.
-    2.  **Value/Nurture Email**: Build a deeper connection by sharing your story or providing more value.
-    3.  **Call-to-Action (CTA) Email**: Drive conversions with a compelling offer or product showcase.
--   **💻 Instant & Interactive Output**: View the generated subject lines and email bodies in a clean, tabbed interface.
--   **📋 Easy Copy-Paste**: A dedicated "Copy" button for each email allows for quick and seamless transfer of the content to your email marketing platform (e.g., Mailchimp, ConvertKit).
--   **🌓 Sleek, Responsive UI**: A modern and intuitive design that looks great on any device, complete with both **Light** and **Dark** themes.
--   **💾 Persistent State**: Your inputs and theme preference are automatically saved in your browser's local storage, so you can pick up right where you left off.
--   **✅ Instant Validation**: The app provides immediate feedback if required fields are empty, preventing unnecessary API calls and improving the user experience.
-
-## 🛠️ Tech Stack
-
--   **Frontend**: [React](https://react.dev/) with [TypeScript](https://www.typescriptlang.org/) for a robust and type-safe component-based architecture.
--   **Styling**: [Tailwind CSS](https://tailwindcss.com/) for a utility-first approach to create a modern and responsive design.
--   **AI Model**: [Google Gemini API](https://ai.google.dev/gemini-api) using the `@google/genai` library to interface with the `gemini-2.5-flash` model for fast and high-quality text generation.
-
-## ⚙️ How to Use
-
-1.  **Fill in the Inputs**:
-    -   In the **"Newsletter Topic / Product"** field, enter the name of your product, service, or newsletter.
-    -   In the **"Sequence Goal"** field, define the main objective of the email series.
-    -   In the **"Key Value/Content Points"** text area, outline the core message for each of the three emails. The default provides a great starting template.
-2.  **Define the Brand Voice**:
-    -   In the bottom settings bar, specify the tone you want the AI to adopt in the **"Brand Voice"** field.
-3.  **Generate the Sequence**:
-    -   Click the **"Generate Sequence"** button. The AI will process your inputs and generate the content.
-4.  **Review and Copy**:
-    -   The generated emails will appear in the tabbed panel on the right.
-    -   Switch between the "Email 1", "Email 2", and "Email 3" tabs to review each one.
-    -   Use the **"Copy"** button to save the subject and body to your clipboard, ready to be pasted into your email client.
-
----
-Developed by **[hsini mohamed](https://github.com/hsinidev)**.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
